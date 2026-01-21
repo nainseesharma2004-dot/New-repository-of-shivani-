@@ -1,0 +1,21 @@
+body
+
+.head1{
+    color: blueviolet;
+    text-align: center;
+    font-size: 50px;
+    text-decoration: underline red wavy;
+}
+.head2{
+    word-spacing: 40px;
+    letter-spacing: 40px;
+
+}
+.para{
+    line-height: 30px;
+}
+.head3{
+    text-transform: capitalize;
+    text-shadow: 2px 3px 12px blue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
